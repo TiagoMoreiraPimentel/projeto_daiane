@@ -1546,14 +1546,16 @@ table {
     top: calc(100% + 1px);
     left: 0;
     right: 0;
-    background: #183231;
+    background: rgba(24, 50, 49, 0.98);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
     border-bottom: 1px solid rgba(200, 169, 106, 0.18);
-    padding: 20px 20px 28px;
+    padding: 14px 24px 22px;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
     gap: 0;
     display: none;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.18);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
   }
   .nav-menu.open {
     display: flex;
@@ -1561,9 +1563,17 @@ table {
   .nav-link {
     display: block;
     width: 100%;
-    padding: 14px 0;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    font-size: 14px;
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.86);
+  }
+  .nav-link:last-of-type {
+    border-bottom: none;
   }
   .nav-link::after {
     display: none;
@@ -1572,9 +1582,7 @@ table {
     display: block;
   }
   .nav-btn {
-    margin: 18px 0 0;
-    width: 100%;
-    justify-content: center;
+    display: none !important;
   }
   .hero {
     padding: 48px 0 56px;
