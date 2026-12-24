@@ -1569,7 +1569,7 @@ table {
     display: none;
   }
   .nav {
-    min-height: 88px;
+    min-height: 84px;
   }
   .brand {
     flex-direction: column;
@@ -1588,7 +1588,7 @@ table {
   }
   .logo-tagline {
     display: block;
-    font-size: 9px;
+    font-size: 7px;
     font-weight: 500;
     line-height: 1.2;
     letter-spacing: 0.06em;
@@ -1604,8 +1604,8 @@ table {
     top: calc(100% + 1px);
     left: 0;
     right: 0;
-    max-height: calc(100vh - 89px);
-    max-height: calc(100dvh - 89px);
+    max-height: calc(100vh - 85px);
+    max-height: calc(100dvh - 85px);
     overflow-y: auto;
     background: #183231;
     border-bottom: 1px solid rgba(200, 169, 106, 0.18);
@@ -2046,8 +2046,7 @@ table {
     height: 76px;
   }
   .footer .logo-tagline {
-    font-size: 11px;
-    letter-spacing: 0.08em;
+    font-size: 9px;
   }
   .footer-inner {
     flex-direction: column;
