@@ -1596,6 +1596,14 @@ table {
   .btn {
     white-space: normal;
     text-align: center;
+    max-width: 100%;
+  }
+  .btn-large {
+    padding: 16px 22px;
+    font-size: 12px;
+  }
+  .cta-banner .btn {
+    width: 100%;
   }
   .hero-actions {
     flex-direction: column;
