@@ -1,0 +1,542 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DP Engenharia - Perícias judiciais, laudos técnicos, avaliação de imóveis e consultoria em engenharia diagnóstica. Atendimento em Cajamar, São Paulo e região. Fale com a engenheira Daiane Pimentel.">
+  <meta name="theme-color" content="#183231">
+  <meta property="og:title" content="DP Engenharia | Perícias e Laudos Técnicos">
+  <meta property="og:description" content="Engenharia que evita prejuízos na sua obra. Perícia judicial, laudos técnicos e consultoria com clareza e segurança técnica.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <title>DP Engenharia | Perícias Judiciais, Laudos Técnicos e Consultoria</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/favicon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s7-6.2 7-11.2A7 7 0 1 0 5 10.8C5 15.8 12 22 12 22Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10.5" r="2.7" stroke="currentColor" stroke-width="1.6"/></svg>
+          Cajamar • São Paulo e região
+        </span>
+        <a class="topbar-item topbar-link hide-mobile" href="mailto:engdaianepimentel@gmail.com">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7l9 7 9-7" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/></svg>
+          engdaianepimentel<wbr>@gmail.com
+        </a>
+      </div>
+      <a class="topbar-cta" href="https://wa.me/5511933126372?text=Ol%C3%A1%2C%20Daiane!%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.94 11.94 0 0 0 12.02 0C5.4 0 .02 5.38.02 12c0 2.12.55 4.19 1.6 6.02L0 24l6.14-1.6A11.95 11.95 0 0 0 12.01 24h.01c6.61 0 11.99-5.38 11.99-12 0-3.2-1.25-6.22-3.49-8.52ZM12.02 21.8h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.64.95.97-3.55-.24-.37A9.86 9.86 0 0 1 2.22 12c0-5.4 4.4-9.8 9.81-9.8 2.62 0 5.08 1.02 6.93 2.88a9.74 9.74 0 0 1 2.87 6.93c0 5.4-4.4 9.79-9.81 9.79Zm5.38-7.33c-.29-.15-1.74-.86-2.01-.96-.27-.1-.47-.15-.66.15-.2.29-.76.96-.93 1.16-.17.2-.34.22-.63.07-.29-.15-1.24-.46-2.36-1.46-.87-.77-1.46-1.73-1.63-2.02-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.52-.07-.15-.66-1.59-.91-2.18-.24-.58-.49-.5-.66-.51h-.57c-.2 0-.52.07-.79.37-.27.29-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.74-.71 1.99-1.4.25-.69.25-1.28.17-1.4-.07-.12-.27-.2-.56-.35Z"/></svg>
+        WhatsApp: (11) 93312-6372
+      </a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a class="brand" href="#inicio" aria-label="DP Engenharia - início">
+        <img src="assets/logo-header.png" alt="DP Engenharia - Daiane Pimentel" class="brand-logo" width="210" height="140" decoding="async">
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#servicos" class="nav-link">Serviços</a>
+        <a href="#atuacao" class="nav-link">Áreas de atuação</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#como-funciona" class="nav-link">Como funciona</a>
+        <a href="#contato" class="nav-link nav-link-contact">Contato</a>
+        <a class="btn btn-primary btn-small nav-btn" href="https://wa.me/5511933126372?text=Ol%C3%A1%2C%20Daiane!%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener">Solicitar orçamento</a>
+      </nav>
+    </div>
+  </header>
+  <!-- Hero -->
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1800&q=80" alt="" class="hero-bg-img" fetchpriority="high" decoding="async">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">
+            <span class="eyebrow-line"></span>
+            Perícia judicial • Laudos técnicos • Engenharia diagnóstica
+          </p>
+          <h1>Engenharia que evita prejuízos <span class="text-gold">na sua obra.</span></h1>
+          <p class="hero-lead">
+            Laudos técnicos, perícias e consultoria em engenharia com análise clara,
+            responsabilidade técnica e foco em segurança para a sua decisão.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/5511933126372?text=Ol%C3%A1%2C%20Daiane!%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.94 11.94 0 0 0 12.02 0C5.4 0 .02 5.38.02 12c0 2.12.55 4.19 1.6 6.02L0 24l6.14-1.6A11.95 11.95 0 0 0 12.01 24h.01c6.61 0 11.99-5.38 11.99-12 0-3.2-1.25-6.22-3.49-8.52ZM12.02 21.8h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.64.95.97-3.55-.24-.37A9.86 9.86 0 0 1 2.22 12c0-5.4 4.4-9.8 9.81-9.8 2.62 0 5.08 1.02 6.93 2.88a9.74 9.74 0 0 1 2.87 6.93c0 5.4-4.4 9.79-9.81 9.79Zm5.38-7.33c-.29-.15-1.74-.86-2.01-.96-.27-.1-.47-.15-.66.15-.2.29-.76.96-.93 1.16-.17.2-.34.22-.63.07-.29-.15-1.24-.46-2.36-1.46-.87-.77-1.46-1.73-1.63-2.02-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.52-.07-.15-.66-1.59-.91-2.18-.24-.58-.49-.5-.66-.51h-.57c-.2 0-.52.07-.79.37-.27.29-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.74-.71 1.99-1.4.25-.69.25-1.28.17-1.4-.07-.12-.27-.2-.56-.35Z"/></svg>
+              Falar com a engenheira
+            </a>
+            <a class="btn btn-outline-light" href="#servicos">Conhecer serviços</a>
+          </div>
+          <div class="hero-trust">
+            <div class="hero-trust-item">
+              <span class="hero-trust-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 12.5 11 14.5 15.5 9.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 3 19 6v5c0 5-3 7.5-7 9-4-1.5-7-4-7-9V6l7-3Z" stroke="currentColor" stroke-width="1.7"/></svg>
+              </span>
+              <span>Atendimento técnico e responsável</span>
+            </div>
+            <div class="hero-trust-item">
+              <span class="hero-trust-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M7 12h10M10 17h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <span>Laudos claros e objetivos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="hero-panel-card">
+            <p class="panel-label">Atendimento especializado</p>
+            <h2>Precisa de um laudo ou parecer técnico?</h2>
+            <p class="panel-text">Conte com uma avaliação profissional para tomar decisões com segurança, evitar prejuízos e resolver problemas técnicos com clareza.</p>
+            <ul class="panel-list">
+              <li>
+                <span class="panel-check" aria-hidden="true">&#10003;</span>
+                <span>Perícia judicial e assistência técnica</span>
+              </li>
+              <li>
+                <span class="panel-check" aria-hidden="true">&#10003;</span>
+                <span>Vícios construtivos e inspeção predial</span>
+              </li>
+              <li>
+                <span class="panel-check" aria-hidden="true">&#10003;</span>
+                <span>Avaliação e regularização de imóveis</span>
+              </li>
+              <li>
+                <span class="panel-check" aria-hidden="true">&#10003;</span>
+                <span>Consultoria para obras e condomínios</span>
+              </li>
+            </ul>
+            <a class="panel-link" href="https://wa.me/5511933126372?text=Ol%C3%A1%2C%20Daiane!%20Preciso%20de%20um%20laudo%2Fparecer%20t%C3%A9cnico%20e%20gostaria%20de%20orienta%C3%A7%C3%A3o." target="_blank" rel="noopener">
+              Solicitar atendimento no WhatsApp
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#servicos" aria-label="Rolar para serviços">
+        <span>Role para ver mais</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </a>
+    </section>
+
+    <!-- Trust strip -->
+    <div class="trust-strip">
+      <div class="container trust-strip-inner">
+        <div class="trust-strip-item">
+          <strong>Perícia</strong>
+          <span>Atuação técnica em processos e conflitos</span>
+        </div>
+        <div class="trust-divider" aria-hidden="true"></div>
+        <div class="trust-strip-item">
+          <strong>Diagnóstico</strong>
+          <span>Identificação clara da causa do problema</span>
+        </div>
+        <div class="trust-divider" aria-hidden="true"></div>
+        <div class="trust-strip-item">
+          <strong>Consultoria</strong>
+          <span>Orientação para decisões seguras na obra</span>
+        </div>
+        <div class="trust-divider" aria-hidden="true"></div>
+        <div class="trust-strip-item">
+          <strong>Clareza</strong>
+          <span>Comunicação técnica acessível para o cliente</span>
+        </div>
+      </div>
+    </div>
+    <!-- Services -->
+    <section class="section section-light" id="servicos">
+      <div class="container">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span>Serviços</p>
+            <h2>Soluções em engenharia com <span class="text-gold-dark">rigor técnico</span> e clareza.</h2>
+          </div>
+          <p class="section-lead">Atendimento para quem precisa de um diagnóstico confiável, documentação técnica ou apoio especializado em obra, imóvel ou processo.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 3h6l4 4v12a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.6"/><path d="M14 3v4h4M9 13h6M9 17h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Laudos Técnicos</h3>
+            <p>Documentação técnica clara para identificar problemas, registrar condições do imóvel e embasar decisões com segurança.</p>
+            <ul class="service-tags">
+              <li>Inspeção predial</li>
+              <li>Vício construtivo</li>
+              <li>Entrega de obra</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m3 21 7.5-7.5M14 6l4 4M12 8l4 4M7 13l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="m13.5 4.5 6 6a1.5 1.5 0 0 1 0 2l-4 4a1.5 1.5 0 0 1-2 0l-6-6a1.5 1.5 0 0 1 0-2l4-4a1.5 1.5 0 0 1 2 0Z" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3>Perícia Judicial & Assistência Técnica</h3>
+            <p>Apoio técnico em processos judiciais e extrajudiciais, com análise fundamentada, quesitos e acompanhamento de perícia.</p>
+            <ul class="service-tags">
+              <li>Assistência técnica</li>
+              <li>Parecer técnico</li>
+              <li>Quesitos</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M5.5 9.8V21h13V9.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M10 21v-5h4v5" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3>Avaliação de Imóveis</h3>
+            <p>Avaliação técnica para compra, venda, locação, negociação ou contestação de valores, com critério e fundamentação.</p>
+            <ul class="service-tags">
+              <li>Valor de mercado</li>
+              <li>Laudo de avaliação</li>
+              <li>Negociação segura</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v3M12 18v3M4.2 7.2l2.1 1.2M17.7 15.6l2.1 1.2M3 12h3M18 12h3M4.2 16.8l2.1-1.2M17.7 8.4l2.1-1.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3>Engenharia Diagnóstica</h3>
+            <p>Investigação de patologias construtivas como trincas, infiltrações, umidade e falhas de execução, com orientação técnica.</p>
+            <ul class="service-tags">
+              <li>Patologias</li>
+              <li>Infiltrações</li>
+              <li>Causa e solução</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 11l2 2 4-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 12a8 8 0 1 1-3.1-6.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M16 4h4v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Regularização & Usucapião</h3>
+            <p>Suporte técnico para regularização de imóveis e processos de usucapião, com a documentação necessária para dar andamento com segurança.</p>
+            <ul class="service-tags">
+              <li>Usucapião</li>
+              <li>Regularização</li>
+              <li>Documentação</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14.5 4.5a3 3 0 0 0 4 4L13 14l-3-3 5.5-5.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m10 11-5.5 5.5a1.41 1.41 0 1 0 2 2L12 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Consultoria para Obras</h3>
+            <p>Orientação técnica para construtoras, síndicos, administradoras e proprietários que precisam evitar erros e prejuízos na obra.</p>
+            <ul class="service-tags">
+              <li>Obras e reformas</li>
+              <li>Condomínios</li>
+              <li>Prevenção</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="section-cta-row">
+          <p>Não sabe qual serviço se encaixa no seu caso?</p>
+          <a class="link-arrow" href="https://wa.me/5511933126372?text=Ol%C3%A1%2C%20Daiane!%20Tenho%20uma%20d%C3%BAvida%20e%20gostaria%20de%20saber%20qual%20servi%C3%A7o%20%C3%A9%20o%20ideal%20para%20o%20meu%20caso." target="_blank" rel="noopener">
+            Receba orientação no WhatsApp
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- Audience / Areas -->
+    <section class="section section-dark" id="atuacao">
+      <div class="container">
+        <div class="section-heading section-heading-center">
+          <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span>Para quem é<span class="eyebrow-line"></span></p>
+          <h2>Atendimento técnico para cada <span class="text-gold">necessidade.</span></h2>
+          <p class="section-lead">Soluções de engenharia para pessoas, profissionais e empresas que precisam de clareza técnica e segurança na decisão.</p>
+        </div>
+
+        <div class="audience-grid">
+          <div class="audience-card">
+            <div class="audience-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 9a7 7 0 0 1 14 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Pessoas físicas</h3>
+            <p>Laudos, avaliações e diagnósticos para quem precisa entender um problema no imóvel, comprar, vender ou regularizar com segurança.</p>
+          </div>
+          <div class="audience-card">
+            <div class="audience-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7h10v10H7z" stroke="currentColor" stroke-width="1.6"/><path d="M4 4h4v4H4zM16 4h4v4h-4zM4 16h4v4H4zM16 16h4v4h-4z" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3>Advogados e escritórios</h3>
+            <p>Assistência técnica processual, quesitos, pareceres e laudos para dar suporte técnico consistente em ações judiciais.</p>
+          </div>
+          <div class="audience-card">
+            <div class="audience-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M9 21v-6h6v6M9 10h.01M12 10h.01M15 10h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Construtoras e engenheiros</h3>
+            <p>Consultoria técnica, vistoria cautelar de vizinhança e apoio em obras para prevenir conflitos e retrabalhos.</p>
+          </div>
+          <div class="audience-card">
+            <div class="audience-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 21V9l8-5 8 5v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M9 21v-8h6v8M8 10h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Condomínios e síndicos</h3>
+            <p>Inspeção predial, diagnóstico de patologias e consultoria para manutenção, reformas e tomada de decisão.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-light" id="sobre">
+      <div class="container about-grid">
+        <div class="about-media">
+          <div class="about-photo-frame">
+            <img src="assets/daiane.jpg" alt="Daiane Pimentel - Engenheira civil" class="about-photo" loading="lazy" decoding="async">
+          </div>
+          <div class="about-floating-card">
+            <p class="about-floating-number">DP</p>
+            <p class="about-floating-text">Engenharia com<br><strong>responsabilidade técnica</strong></p>
+          </div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Sobre</p>
+          <h2>Confiança técnica para decisões que <span class="text-gold-dark">não podem dar errado.</span></h2>
+          <p class="about-lead">
+            A <strong>DP Engenharia</strong> é liderada pela engenheira <strong>Daiane Pimentel</strong>, atuando com perícias judiciais, laudos técnicos e engenharia diagnóstica.
+          </p>
+          <p>
+            O trabalho é guiado por análise criteriosa, linguagem clara e compromisso com a realidade de cada cliente. Seja para identificar a causa de um problema construtivo, avaliar um imóvel, apoiar um processo judicial ou orientar uma obra, o objetivo é o mesmo: entregar um diagnóstico técnico confiável para que você decida com segurança.
+          </p>
+          <div class="about-points">
+            <div class="about-point">
+              <span class="about-point-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12.5 11 14.5 15.5 9.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/></svg>
+              </span>
+              <div>
+                <strong>Olhar técnico e imparcial</strong>
+                <p>Avaliação fundamentada para apontar o problema e orientar o caminho.</p>
+              </div>
+            </div>
+            <div class="about-point">
+              <span class="about-point-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12.5 11 14.5 15.5 9.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/></svg>
+              </span>
+              <div>
+                <strong>Clareza na comunicação</strong>
+                <p>Explicação técnica acessível, sem perder a precisão que o caso exige.</p>
+              </div>
+            </div>
+            <div class="about-point">
+              <span class="about-point-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 12.5 11 14.5 15.5 9.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/></svg>
+              </span>
+              <div>
+                <strong>Foco em prevenir prejuízos</strong>
+                <p>Atuação orientada a reduzir riscos, retrabalhos e conflitos.</p>
+              </div>
+            </div>
+          </div>
+          <a class="btn btn-primary" href="https://wa.me/5511933126372?text=Ol%C3%A1%2C%20Daiane!%20Gostaria%20de%20conhecer%20melhor%20seus%20servi%C3%A7os." target="_blank" rel="noopener">Conversar com a Daiane</a>
+        </div>
+      </div>
+    </section>
+    <!-- Process -->
+    <section class="section section-cream" id="como-funciona">
+      <div class="container">
+        <div class="section-heading section-heading-center">
+          <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span>Como funciona<span class="eyebrow-line"></span></p>
+          <h2>Do primeiro contato ao <span class="text-gold-dark">diagnóstico técnico.</span></h2>
+          <p class="section-lead">Um processo simples, com atendimento próximo e orientação em cada etapa.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <div class="process-num">01</div>
+            <h3>Contato inicial</h3>
+            <p>Você chama no WhatsApp e explica sua necessidade: obra, imóvel, laudo ou processo.</p>
+          </div>
+          <div class="process-connector" aria-hidden="true"></div>
+          <div class="process-step">
+            <div class="process-num">02</div>
+            <h3>Análise do caso</h3>
+            <p>Entendemos o contexto e indicamos o serviço técnico mais adequado para a sua situação.</p>
+          </div>
+          <div class="process-connector" aria-hidden="true"></div>
+          <div class="process-step">
+            <div class="process-num">03</div>
+            <h3>Orçamento e orientação</h3>
+            <p>Você recebe orientação clara sobre os próximos passos, prazos e o orçamento do serviço.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA banner -->
+    <section class="cta-banner">
+      <div class="cta-banner-bg" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1800&q=80" alt="" loading="lazy" decoding="async">
+        <div class="cta-banner-overlay"></div>
+      </div>
+      <div class="container cta-banner-inner">
+        <p class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span>Atendimento especializado</p>
+        <h2>Evite prejuízos com um <span class="text-gold">parecer técnico</span> de confiança.</h2>
+        <p>Se você está diante de um problema na obra, precisa de um laudo ou quer segurança técnica para decidir, vamos conversar.</p>
+        <a class="btn btn-primary btn-large" href="https://wa.me/5511933126372?text=Ol%C3%A1%2C%20Daiane!%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+          Solicitar orçamento pelo WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-light" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Dúvidas frequentes</p>
+          <h2>Respostas rápidas para <span class="text-gold-dark">começar certo.</span></h2>
+          <p class="section-lead">Algumas dúvidas comuns de quem busca um serviço de engenharia técnica.</p>
+          <div class="faq-contact-card">
+            <p><strong>Ainda com dúvida?</strong></p>
+            <p>Envie sua situação pelo WhatsApp e receba uma orientação inicial.</p>
+            <a class="link-arrow" href="https://wa.me/5511933126372?text=Ol%C3%A1%2C%20Daiane!%20Tenho%20uma%20d%C3%BAvida%20sobre%20um%20servi%C3%A7o%20de%20engenharia." target="_blank" rel="noopener">
+              Tirar dúvida no WhatsApp
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Quando devo solicitar um laudo técnico?</summary>
+            <div class="faq-answer"><p>Quando há sinais de problemas no imóvel (trincas, infiltrações, umidade, falhas de execução), em entregas/recebimentos de obra, disputas, negociações ou sempre que você precisar de um documento técnico para embasar uma decisão.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Qual a diferença entre perícia e assistência técnica?</summary>
+            <div class="faq-answer"><p>A perícia é a análise técnica oficial do caso (judicial ou extrajudicial). Já a assistência técnica acompanha esse processo em defesa de uma das partes, elaborando quesitos, analisando o laudo pericial e emitindo parecer técnico.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Você atende apenas em Cajamar?</summary>
+            <div class="faq-answer"><p>O atendimento é realizado em Cajamar, São Paulo e região. Para entender a disponibilidade para a sua localidade, entre em contato pelo WhatsApp.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Atende condomínios, construtoras e advogados?</summary>
+            <div class="faq-answer"><p>Sim. O atendimento é realizado para pessoas físicas, síndicos e condomínios, construtoras, administradoras e escritórios de advocacia que precisam de suporte técnico em engenharia.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Como solicitar um orçamento?</summary>
+            <div class="faq-answer"><p>Basta clicar em qualquer botão de WhatsApp do site e enviar uma breve descrição do seu caso. Você receberá orientação sobre o serviço adequado e os próximos passos.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-dark contact-section" id="contato">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Contato</p>
+          <h2>Vamos entender o seu <span class="text-gold">caso.</span></h2>
+          <p class="section-lead">Entre em contato e receba orientação técnica para o seu imóvel, obra ou processo.</p>
+
+          <div class="contact-cards">
+            <a class="contact-card" href="https://wa.me/5511933126372?text=Ol%C3%A1%2C%20Daiane!%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+              <span class="contact-card-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.94 11.94 0 0 0 12.02 0C5.4 0 .02 5.38.02 12c0 2.12.55 4.19 1.6 6.02L0 24l6.14-1.6A11.95 11.95 0 0 0 12.01 24h.01c6.61 0 11.99-5.38 11.99-12 0-3.2-1.25-6.22-3.49-8.52ZM12.02 21.8h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.64.95.97-3.55-.24-.37A9.86 9.86 0 0 1 2.22 12c0-5.4 4.4-9.8 9.81-9.8 2.62 0 5.08 1.02 6.93 2.88a9.74 9.74 0 0 1 2.87 6.93c0 5.4-4.4 9.79-9.81 9.79Zm5.38-7.33c-.29-.15-1.74-.86-2.01-.96-.27-.1-.47-.15-.66.15-.2.29-.76.96-.93 1.16-.17.2-.34.22-.63.07-.29-.15-1.24-.46-2.36-1.46-.87-.77-1.46-1.73-1.63-2.02-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.52-.07-.15-.66-1.59-.91-2.18-.24-.58-.49-.5-.66-.51h-.57c-.2 0-.52.07-.79.37-.27.29-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.74-.71 1.99-1.4.25-.69.25-1.28.17-1.4-.07-.12-.27-.2-.56-.35Z"/></svg>
+              </span>
+              <span class="contact-card-text">
+                <small>WhatsApp</small>
+                <strong>(11) 93312-6372</strong>
+              </span>
+            </a>
+
+            <a class="contact-card" href="mailto:engdaianepimentel@gmail.com">
+              <span class="contact-card-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7l9 7 9-7" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/></svg>
+              </span>
+              <span class="contact-card-text">
+                <small>E-mail</small>
+                <strong>engdaianepimentel<wbr>@gmail.com</strong>
+              </span>
+            </a>
+
+            <a class="contact-card" href="https://www.instagram.com/eng_daianepimentel/" target="_blank" rel="noopener">
+              <span class="contact-card-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg>
+              </span>
+              <span class="contact-card-text">
+                <small>Instagram</small>
+                <strong>@eng_daianepimentel</strong>
+              </span>
+            </a>
+
+            <a class="contact-card" href="https://www.facebook.com/DaianePimentell/" target="_blank" rel="noopener">
+              <span class="contact-card-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.49-3.92 3.78-3.92 1.1 0 2.24.2 2.24.2v2.47H15.2c-1.24 0-1.63.78-1.63 1.58v1.88h2.78l-.44 2.91h-2.34V20A10 10 0 0 0 22 12.06Z"/></svg>
+              </span>
+              <span class="contact-card-text">
+                <small>Facebook</small>
+                <strong>/DaianePimentell</strong>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-panel">
+          <div class="contact-panel-inner">
+            <p class="panel-label">Localização</p>
+            <h3>Atendimento em Cajamar, São Paulo e região</h3>
+            <p class="contact-address">
+              Av. das Açucenas, 285 – Sala 02<br>
+              Portal dos Ipês – Cajamar/SP<br>
+              CEP 07790-820
+            </p>
+            <div class="contact-panel-divider"></div>
+            <p class="contact-panel-note">Precisa de um laudo, avaliação ou consultoria técnica?</p>
+            <a class="btn btn-primary btn-block" href="https://wa.me/5511933126372?text=Ol%C3%A1%2C%20Daiane!%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+            <p class="contact-panel-small">Resposta pelo WhatsApp em horário comercial.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-header.png" alt="DP Engenharia - Daiane Pimentel" class="footer-logo" loading="lazy" decoding="async" width="180" height="120">
+      </div>
+      <div class="footer-links">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+        <a href="https://www.instagram.com/eng_daianepimentel/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/DaianePimentell/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> DP Engenharia. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="wa-float" href="https://wa.me/5511933126372?text=Ol%C3%A1%2C%20Daiane!%20Vim%20pelo%20site%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.94 11.94 0 0 0 12.02 0C5.4 0 .02 5.38.02 12c0 2.12.55 4.19 1.6 6.02L0 24l6.14-1.6A11.95 11.95 0 0 0 12.01 24h.01c6.61 0 11.99-5.38 11.99-12 0-3.2-1.25-6.22-3.49-8.52ZM12.02 21.8h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.64.95.97-3.55-.24-.37A9.86 9.86 0 0 1 2.22 12c0-5.4 4.4-9.8 9.81-9.8 2.62 0 5.08 1.02 6.93 2.88a9.74 9.74 0 0 1 2.87 6.93c0 5.4-4.4 9.79-9.81 9.79Zm5.38-7.33c-.29-.15-1.74-.86-2.01-.96-.27-.1-.47-.15-.66.15-.2.29-.76.96-.93 1.16-.17.2-.34.22-.63.07-.29-.15-1.24-.46-2.36-1.46-.87-.77-1.46-1.73-1.63-2.02-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.52-.07-.15-.66-1.59-.91-2.18-.24-.58-.49-.5-.66-.51h-.57c-.2 0-.52.07-.79.37-.27.29-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.74-.71 1.99-1.4.25-.69.25-1.28.17-1.4-.07-.12-.27-.2-.56-.35Z"/></svg>
+    <span class="wa-float-text">Fale conosco</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
