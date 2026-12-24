@@ -67,6 +67,58 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  // Mobile: services become a tap-to-expand list. Without JS every card stays open.
+  const mobile = window.matchMedia('(max-width: 760px)');
+  const serviceCards = document.querySelectorAll('.service-card');
+
+  const setupServices = () => {
+    serviceCards.forEach((card, i) => {
+      const title = card.querySelector('h3');
+      const button = title.querySelector('.service-toggle');
+      if (mobile.matches && !button) {
+        const toggleBtn = document.createElement('button');
+        toggleBtn.type = 'button';
+        toggleBtn.className = 'service-toggle';
+        toggleBtn.append(...title.childNodes);
+        title.append(toggleBtn);
+        const setOpen = (open) => {
+          card.classList.toggle('is-collapsed', !open);
+          toggleBtn.setAttribute('aria-expanded', String(open));
+        };
+        toggleBtn.addEventListener('click', () => {
+          setOpen(card.classList.contains('is-collapsed'));
+        });
+        setOpen(i === 0); // first one open, to show there is more inside
+      } else if (!mobile.matches && button) {
+        title.replaceChildren(...button.childNodes);
+        card.classList.remove('is-collapsed');
+      }
+    });
+  };
+  setupServices();
+  mobile.addEventListener('change', setupServices);
+
+  // Mobile: the floating WhatsApp button hides while scrolling down and wherever
+  // the page already shows contact buttons (hero and contact section).
+  const waFloat = document.querySelector('.wa-float');
+  const contact = document.getElementById('contato');
+  const heroActions = document.querySelector('.hero-actions');
+  let lastY = window.scrollY;
+  let scrollingDown = false;
+  const updateWaFloat = () => {
+    if (!waFloat) return;
+    const y = window.scrollY;
+    if (Math.abs(y - lastY) > 6) {
+      scrollingDown = y > lastY;
+      lastY = y;
+    }
+    const inHero = heroActions && heroActions.getBoundingClientRect().bottom > 0;
+    const inContact = contact && contact.getBoundingClientRect().top < window.innerHeight * 0.8;
+    waFloat.classList.toggle('is-hidden', Boolean(scrollingDown || inHero || inContact));
+  };
+  window.addEventListener('scroll', updateWaFloat, { passive: true });
+  updateWaFloat();
+
   // Smooth-scroll fallback for browsers without native smooth behavior on all anchors
   // (CSS scroll-behavior handles most cases; this ensures offset works consistently)
   document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
