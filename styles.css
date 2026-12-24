@@ -1485,9 +1485,39 @@ table {
   margin-bottom: 18px;
 }
 
-/* Logo tagline as text: only on mobile, where the one in the image is too small */
+/* Logo: the tagline in the image is too small to read, so it is cropped out
+   and .logo-tagline shows it as text */
+.brand,
+.footer-brand {
+  flex-direction: column;
+  gap: 6px;
+}
+
+.brand-logo,
+.footer-logo {
+  height: 70px;
+  aspect-ratio: 520 / 262;
+  object-fit: cover;
+  object-position: top;
+}
+
+.footer-logo {
+  height: 77px;
+}
+
 .logo-tagline {
-  display: none;
+  display: block;
+  font-size: 8px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--gold-light);
+}
+
+.footer .logo-tagline {
+  font-size: 9px;
 }
 
 @media (max-width: 1120px) {
@@ -1572,29 +1602,13 @@ table {
     min-height: 84px;
   }
   .brand {
-    flex-direction: column;
     gap: 5px;
-  }
-  /* Crops the tagline out of the image; .logo-tagline replaces it */
-  .brand-logo,
-  .footer-logo {
-    width: auto;
-    aspect-ratio: 520 / 262;
-    object-fit: cover;
-    object-position: top;
   }
   .brand-logo {
     height: 58px;
   }
   .logo-tagline {
-    display: block;
     font-size: 7px;
-    font-weight: 500;
-    line-height: 1.2;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    white-space: nowrap;
-    color: var(--gold-light);
   }
   .menu-toggle {
     display: inline-flex;
@@ -2039,14 +2053,10 @@ table {
     padding: 28px 0;
   }
   .footer-brand {
-    flex-direction: column;
     gap: 7px;
   }
   .footer-logo {
     height: 76px;
-  }
-  .footer .logo-tagline {
-    font-size: 9px;
   }
   .footer-inner {
     flex-direction: column;
