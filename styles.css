@@ -1457,6 +1457,34 @@ table {
 }
 
 /* Responsive */
+/* Labels: same size everywhere, darker gold on light backgrounds */
+.section-light .eyebrow,
+.section-cream .eyebrow,
+.section-light .link-arrow,
+.hero-panel-card .panel-label,
+.contact-panel .panel-label {
+  color: #80622f;
+}
+
+.section-light .link-arrow:hover {
+  color: #5f4820;
+}
+
+.about-copy > .eyebrow,
+.cta-banner .eyebrow {
+  font-size: 12px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.cta-banner .hero-eyebrow {
+  color: #dcc28f;
+}
+
+.section-heading-center h2 {
+  margin-bottom: 18px;
+}
+
 @media (max-width: 1120px) {
   .hero-grid {
     grid-template-columns: minmax(0, 1fr);
