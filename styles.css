@@ -1554,9 +1554,9 @@ table {
     overflow-y: auto;
     background: #183231;
     border-bottom: 1px solid rgba(200, 169, 106, 0.18);
-    padding: 12px 20px 24px;
+    padding: 14px 24px 22px;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
     gap: 0;
     display: none;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
@@ -1567,9 +1567,17 @@ table {
   .nav-link {
     display: block;
     width: 100%;
-    padding: 14px 0;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    font-size: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.86);
+  }
+  .nav-link:last-of-type {
+    border-bottom: none;
   }
   .nav-link::after {
     display: none;
@@ -1578,11 +1586,7 @@ table {
     display: block;
   }
   .nav-btn {
-    margin: 20px 0 0;
-    width: 100%;
-    justify-content: center;
-    padding: 16px 20px;
-    font-size: 13px;
+    display: none !important;
   }
 
   /* Shared type and spacing */
@@ -1631,6 +1635,7 @@ table {
     white-space: normal;
     text-align: center;
     justify-content: center;
+    max-width: 100%;
     padding: 16px 20px;
     line-height: 1.4;
   }
@@ -1839,8 +1844,7 @@ table {
     font-size: 15px;
     line-height: 1.6;
   }
-  .about-copy .btn,
-  .cta-banner .btn {
+  .about-copy .btn {
     width: 100%;
   }
 
@@ -1875,13 +1879,23 @@ table {
   }
 
   /* CTA banner */
+  .cta-banner-inner {
+    text-align: center;
+  }
+  .cta-banner .btn {
+    display: flex;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 16px 28px;
+    font-size: 12px;
+  }
   .cta-banner .hero-eyebrow {
     color: #dcc28f;
   }
   .cta-banner p {
     font-size: 16px;
     line-height: 1.65;
-    margin-bottom: 24px;
+    margin: 0 auto 24px;
   }
 
   /* FAQ */
